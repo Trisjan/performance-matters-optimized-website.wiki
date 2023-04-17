@@ -11,6 +11,16 @@ Ontwerp en maak met een team een website voor een opdrachtgever waarbij je versc
 Tot nu toe heb ik voornamelijk alleen gewerkt aan server-side code, API's en client-side scripting. Een frontender werkt vaak samen in teams zodat je taken kunt verdelen en grote(re) opdrachten in minder tijd kunt realiseren. 
 Als je in een team werkt werk je met meerdere frontenders in één repository samen. Je zult moeten overleggen, afspreken wie waar aan gaat werken, en code en design afspraken maken. Hoe je dat op een goede manier doet leer ik in deze sprint.
 
+## Samenwerken
+Voor deze opdracht moeten we in teamverband werken van 3 developers. 
+
+### Het team
+Voor deze opdracht moesten we aan een aantal eisen voldoen:
+
+![c49b991f-744d-4875-9c50-96e3e014dcde](https://user-images.githubusercontent.com/61830362/232466225-83b51d3f-e803-4d6f-af5d-ae8ccd5a2cc6.jpg)
+
+In onze squad vonden Marco Eliza en Trisjan elkaar in het vormen van een team. 
+
 ## Definition of done
 
 Deze opdracht is done als:
