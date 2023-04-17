@@ -1,5 +1,6 @@
 * [De opdracht](https://github.com/kosterm14/performance-matters-optimized-website/wiki/Analyse#de-opdracht)
 * [Doel van deze opdracht](https://github.com/kosterm14/performance-matters-optimized-website/wiki/Analyse#doel-van-deze-opdracht)
+* [Samenwerken](https://github.com/Trisjan/performance-matters-optimized-website/wiki/Analyseren#samenwerken)
 * [Definition of done](https://github.com/kosterm14/performance-matters-optimized-website/wiki/Analyse#definition-of-done)
 
 ## De opdracht
