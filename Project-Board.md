@@ -2,6 +2,7 @@
 * [Onderbouwing Keuze](https://github.com/Trisjan/performance-matters-optimized-website/wiki/Project-Board#onderbouwing-keuze)
 * [Project Boards](https://github.com/Trisjan/performance-matters-optimized-website/wiki/Project-Board#project-board)
 * [Labels](https://github.com/Trisjan/performance-matters-optimized-website/wiki/Project-Board#labels)
+* [MoScoW](https://github.com/Trisjan/performance-matters-optimized-website/wiki/Project-Board#moscow)
 * [Story Points](https://github.com/Trisjan/performance-matters-optimized-website/wiki/Project-Board#story-points)
 
 ## Introductie
@@ -49,5 +50,16 @@ Om er zeker van te zijn dat we allemaal werk leveren van adequaat niveau, zal al
 Als je werk door een overig teamlid gecheckt is en voldoet aan het niveau wordt dit in Done gezet en is de taak nu officieel afgerond.
 
 ## Labels
+We vonden het na het verkleinen van de taken nog een beetje onduidelijk welke bite sized taken nou bij welke taak op de Backlog hoorde. Dit hebben we gefixt door labels te maken en die toe te voegen aan de taken om zo bijbehorende taken samen te groeperen. (Dit hebben we gedaan voor alle taken niet alleen in de Backlog natuurlijk).
+
+![image](https://user-images.githubusercontent.com/61830362/233792991-d88a0f86-4975-47e0-b9fa-4a47a94924c3.png)
+
+## MoScoW
+Hierna hebben we ook labels gemaakt voor de prioriteit van de taak. We hanteerde hierbij de MoScoW methode.
+
+![image](https://user-images.githubusercontent.com/61830362/233792874-ea11d00c-a288-44b0-9a9a-6f1ce8c87034.png)
 
 ## Story Points
+Ten slot hebben we elke taak op een schaal van 1-5 een moeilijkheid gegeven. Dit deden we doormiddel van story points. Hierbij is een taak met 1 story point relatief makkelijk of snel te doen en een taak met 5 story point relatief moeilijk of kost het veel tijd. Zo kunnen we ten alle tijden ons punten totaal optellen om er zeker van te zijn dat elk teamlid even veel werk levert.
+
+![image](https://user-images.githubusercontent.com/61830362/233793147-727d70bd-7259-4935-904d-bc26c1054d72.png)
