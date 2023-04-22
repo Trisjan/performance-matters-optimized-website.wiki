@@ -1,10 +1,16 @@
+* [Introductie](https://github.com/Trisjan/performance-matters-optimized-website/wiki/Project-Board#introductie)
+* [Onderbouwing Keuze](https://github.com/Trisjan/performance-matters-optimized-website/wiki/Project-Board#onderbouwing-keuze)
+* [Project Boards](https://github.com/Trisjan/performance-matters-optimized-website/wiki/Project-Board#project-board)
+* [Labels](https://github.com/Trisjan/performance-matters-optimized-website/wiki/Project-Board#labels)
+* [Story Points](https://github.com/Trisjan/performance-matters-optimized-website/wiki/Project-Board#story-points)
+
 ## Introductie
 Aan het begin van de samenwerking kwamen we er al snel achter dat er veel te doen was. We begonnen in de analyse fase met het concluderen wat we precies moesten doen en voelde ons meteen een beetje overweldigd door het schijnbaar oneindige aantal taken dat zich op aan het stapelen was. We zijn toen als team tot de conclusie gekomen gebruik te willen maken van een Project Board om zo onze taken bij te houden en de taakverdeling te regelen.
 
-## Onderbouwing keuze
+## Onderbouwing Keuze
 Er zijn natuurlijk veel keuzes wat betreft Project Boards en we hebben daarom ook flink gezocht naar, wat ons betreft, de beste. We kwamen uiteindelijk op Trello en GitHub Projects. We begonnen in de eerste instantie met het maken van een Project Board in Trello omdat sommige groepsleden daar al eerder gebruik van hadden gemaakt maar we kwamen toen tot de realisatie dat het ingebouwde GitHub Project Board veel praktischer zou zijn aangezien we toch al in GitHub te werk gaan. Wel hebben we Trello tijdens het maken van ons GitHub board gebruikt ter inspiratie.
 
-## Project Board
+## Project Boards
 We begonnen door drie boards toe te voegen aan de standaard drie die GitHub voor je maakt. We noemde deze:
 - Backlog
 - Stuck/Errors
@@ -44,4 +50,4 @@ Als je werk door een overig teamlid gecheckt is en voldoet aan het niveau wordt 
 
 ## Labels
 
-## Story points
+## Story Points
