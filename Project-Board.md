@@ -1,3 +1,7 @@
+# Project Board
+
+### Inhoudsopgave
+
 * [Introductie](https://github.com/Trisjan/performance-matters-optimized-website/wiki/Project-Board#introductie)
 * [Onderbouwing Keuze](https://github.com/Trisjan/performance-matters-optimized-website/wiki/Project-Board#onderbouwing-keuze)
 * [Project Boards](https://github.com/Trisjan/performance-matters-optimized-website/wiki/Project-Board#project-board)
