@@ -8,7 +8,7 @@ Er is ook een planning te zien in de projects tab!
 Wij hebben onze wiki ingedeeld volgens de developers lifecycle: 
 <br>
 <br>
-[🌷 - Visual Thinking]
+[🌷 - Visual Thinking](https://github.com/Trisjan/performance-matters-optimized-website/wiki)
 <br>
 [ 🔍- Analyse](https://github.com/Trisjan/performance-matters-optimized-website/wiki/Analyse)
 <br>
