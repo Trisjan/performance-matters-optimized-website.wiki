@@ -12,7 +12,7 @@ Hier kan je lezen wat wij in de analysefase hebben gedaan! 🌷
 * [Doel van deze opdracht](https://github.com/kosterm14/performance-matters-optimized-website/wiki/Analyse#doel-van-deze-opdracht)
 * [Definition of done](https://github.com/kosterm14/performance-matters-optimized-website/wiki/Analyse#definition-of-done)
 * [Het Team](https://github.com/Trisjan/performance-matters-optimized-website/wiki/Analyse/#het-team)
-* 
+* [Team Canvas](https://github.com/Trisjan/performance-matters-optimized-website/wiki/Analyse#team-canvas)
 
 
 ***
@@ -51,7 +51,7 @@ Voor de opdracht bestaat het team uit:
 
 Wij hebben de afgelopen sprints gewerkt met de opdrachtgever Visual Thinking. Nu gaan wij samenwerken om de website nog beter te maken! 
 
-## Teamcanvas
+## Team Canvas
 
 Wij hebben de eerste week samen een teamcanvas ingevuld. Hierin hebben wij samen onze afspraken, doelen, verwachtingen en taakverdeling besproken. 
 
