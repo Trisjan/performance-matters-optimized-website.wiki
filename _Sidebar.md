@@ -12,6 +12,8 @@ Wij hebben onze wiki ingedeeld volgens de developers lifecycle:
 <br>
 [ 🔍- Analyse](https://github.com/Trisjan/performance-matters-optimized-website/wiki/Analyse)
 <br>
+[🗒️ - Project Board ](https://github.com/Trisjan/performance-matters-optimized-website/wiki/Project-Board)
+<br>
 [ 📝 - Ontwerpen](https://github.com/Trisjan/performance-matters-optimized-website/wiki/Ontwerpen)
 <br>
 [ 🛠️ - Bouwen](https://github.com/Trisjan/performance-matters-optimized-website/wiki/Bouwen)
