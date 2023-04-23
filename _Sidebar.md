@@ -1,6 +1,6 @@
-# Welkom in de wiki van de Squad Page🌷
+# Welkom in de wiki van Visual Thinking: Sprint 10🌷
 
-Hier kan je mijn process volgen voor het hele project! 
+Hier kan ons process volgen voor het hele project! 
 Er is ook een planning te zien in de projects tab! 
 
 ***
