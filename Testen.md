@@ -1,6 +1,6 @@
-Feedback Opdrachtgever
-Kampvuursessie
-Pagespeed Insights
+* Feedback Opdrachtgever
+* [Kampvuursessie](https://github.com/Trisjan/performance-matters-optimized-website/wiki/Testen#kampvuursessie-1205)
+* Pagespeed Insights
 
 ## Kampvuursessie (12/05)
 
